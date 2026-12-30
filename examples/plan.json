@@ -1,0 +1,123 @@
+{
+  "video": "talk.mp4",
+  "words": "work/words.json",
+  "handle": "@yourname",
+  "parts": [
+    {
+      "title": "Why your money disappears",
+      "hook": "Saving is not about discipline",
+      "segments": [
+        [
+          52.8,
+          55.3
+        ],
+        [
+          0,
+          17.1
+        ]
+      ],
+      "cards": [
+        {
+          "at": 6.6,
+          "dur": 4.2,
+          "type": "stat",
+          "value": 600,
+          "prefix": "$",
+          "label": "earned a month, gone by the 20th"
+        },
+        {
+          "at": 11.1,
+          "dur": 3.8,
+          "type": "list",
+          "items": [
+            "Budgets",
+            "Apps",
+            "Nothing worked"
+          ]
+        }
+      ],
+      "caption": "The money was always one tap away. Where does yours go first?\n\n#moneytips #savingmoney #payday"
+    },
+    {
+      "title": "The trick: distance",
+      "hook": "$1,200 saved. No willpower.",
+      "segments": [
+        [
+          27.3,
+          30.1
+        ],
+        [
+          17.15,
+          33.7
+        ]
+      ],
+      "cards": [
+        {
+          "at": 19.5,
+          "dur": 3.6,
+          "type": "text",
+          "title": "A second bank. No card.",
+          "sub": "Out of reach on purpose"
+        },
+        {
+          "at": 23.8,
+          "dur": 3.2,
+          "type": "stat",
+          "value": 100,
+          "prefix": "$",
+          "label": "moved every payday"
+        },
+        {
+          "at": 27.6,
+          "dur": 2.9,
+          "type": "stat",
+          "value": 1200,
+          "prefix": "$",
+          "label": "saved in year one"
+        }
+      ],
+      "caption": "He threw away the card on purpose. Would you?\n\n#moneytips #savingmoney #payday"
+    },
+    {
+      "title": "The 3-step rule",
+      "hook": "Why do raises disappear?",
+      "segments": [
+        [
+          35.7,
+          38.35
+        ],
+        [
+          30.1,
+          55.4
+        ]
+      ],
+      "cards": [
+        {
+          "at": 38.7,
+          "dur": 3.5,
+          "type": "compare",
+          "prefix": "$",
+          "left": {
+            "label": "After 1 year",
+            "value": 1200
+          },
+          "right": {
+            "label": "After 5 years",
+            "value": 11000
+          }
+        },
+        {
+          "at": 43.5,
+          "dur": 6.1,
+          "type": "list",
+          "items": [
+            "Move it on payday",
+            "Make it hard to reach",
+            "Save half of every raise"
+          ]
+        }
+      ],
+      "caption": "Step 3 is the part nobody does. Which step is hardest for you?\n\n#moneytips #savingmoney #payday"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "clip-maker",
+  "version": "1.0.0",
+  "description": "Turn a long talking video into a series of finished vertical shorts. Free, no API keys.",
+  "author": {"name": "Caadil"},
+  "license": "MIT"
+}

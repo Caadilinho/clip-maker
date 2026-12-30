@@ -1,0 +1,7 @@
+{
+  "name": "clip-maker",
+  "owner": {"name": "Caadil"},
+  "plugins": [
+    {"name": "clip-maker", "source": "./", "description": "Turn a long talking video into a series of finished vertical shorts. Free, no API keys."}
+  ]
+}
